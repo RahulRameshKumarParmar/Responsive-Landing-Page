@@ -6,7 +6,7 @@ export default function DataSection() {
 
                     <h1 className='not-italic font-bold text-[72px] leading-[87px] tracking-[-0.02em] text-[#212529] order-none self-stretch flex-grow-0 relative z-1'>100% your data</h1>
 
-                    <img className="absolute top-18 left-50 z-0" src="../small yellow uynderline.svg" alt="underline design" />
+                    <img loading='lazy' className="absolute top-18 left-50 z-0" src="../small yellow uynderline.svg" alt="underline design" />
 
                     <p className='relative z-1 not-italic font-normal text-[18px] leading-[30px] text-[#212529] order-1 self-stretch flex-grow-0 mt-6 mb-[60px]'>The app is open source and your notes are saved to an open format, so you'll always have access to them. Uses End-To-End Encryption (E2EE) to secure your notes and ensure no-one but yourself can access them.
                     </p>
@@ -15,7 +15,7 @@ export default function DataSection() {
                 </div>
 
                 <div>
-                    <img className="max-w-[721px]" src="../your-data-img.jpg" alt="work together image explaination" />
+                    <img loading='lazy' className="max-w-[721px]" src="../your-data-img.jpg" alt="work together image explaination" />
                 </div>
             </div>
         </section>

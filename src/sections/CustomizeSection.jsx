@@ -9,7 +9,7 @@ export default function CustomizeSection() {
                     <h1 className='not-italic font-bold text-[72px] leading-[87px] tracking-[-0.02em] text-[#212529] order-none self-stretch flex-grow-0 relative z-1'>Customise it
 to <br /> your needs</h1>
 
-                    <img className="absolute top-29 -left-5 z-0" src="../Yellow Underline.svg" alt="underline design" />
+                    <img loading='lazy' className="absolute top-29 -left-5 z-0" src="../Yellow Underline.svg" alt="underline design" />
 
                     <p className='relative z-1 not-italic font-normal text-[18px] leading-[30px] text-[#212529] order-1 self-stretch flex-grow-0 mt-6 mb-10 max-w-[95%]'>Customise the app with plugins, custom themes and multiple text editors (Rich Text or Markdown). Or create your own scripts and plugins using the Extension API.
                     </p>

@@ -4,7 +4,7 @@ export default function FavouriteAppsSection() {
       <div className='relative flex items-center max-w-[1480px] mx-auto z-10 gap-25'>
 
         <div>
-          <img className="max-w-[582px]" src="../Apps bg.webp" alt="work together image explaination" />
+          <img loading='lazy' className="max-w-[582px]" src="../Apps bg.webp" alt="work together image explaination" />
         </div>
 
         <div>
