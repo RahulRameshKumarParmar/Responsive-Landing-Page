@@ -1,8 +1,14 @@
 import './App.css'
+import CustomizeSection from './sections/CustomizeSection'
+import DataSection from './sections/DataSection'
 import ExtensionSection from './sections/ExtensionSection'
+import FavouriteAppsSection from './sections/FavouriteAppsSection'
 import Header from './sections/Header'
 import HeroSection from './sections/HeroSection'
+import OurSponsersSection from './sections/OurSponsersSection'
 import ProjectManagementSection from './sections/ProjectManagementSection'
+import TestimonialSection from './sections/TestimonialSection'
+import WorkEverywhereSection from './sections/WorkEverywhereSection'
 
 function App() {
 
@@ -12,6 +18,12 @@ function App() {
       <HeroSection />
       <ProjectManagementSection />
       <ExtensionSection />
+      <CustomizeSection />
+      <WorkEverywhereSection />
+      <DataSection />
+      <OurSponsersSection />
+      <FavouriteAppsSection />
+      <TestimonialSection />
     </main>
   )
 }
