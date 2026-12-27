@@ -7,7 +7,7 @@ export default function TestimonialSection() {
   return (
 
     <section className='relative py-[140px]'>
-      <div className='w-full flex flex-col items-center max-w-[1480px] mx-auto  overflow-y-visible'>
+      <div className='w-full flex flex-col items-center max-w-[1480px] mx-auto overflow-y-visible'>
         <div className="mb-[60px]">
 
           <h1 className='not-italic font-bold text-[72px] leading-[87px] tracking-[-0.02em] text-[#212529] order-none self-stretch flex-grow-0 relative z-1 text-center'>What Our Clients Says</h1>
@@ -27,12 +27,13 @@ export default function TestimonialSection() {
           slidesPerGroup={3}
           loop={true}
           modules={[Pagination]}
-          className="mySwiper w-full                [--swiper-pagination-color:#043873]
+          style={{paddingBottom: '70px'}}
+          className="mySwiper w-full          [--swiper-pagination-color:#043873]
     [--swiper-pagination-bullet-inactive-color:#4F9CF9]
     [--swiper-pagination-bullet-inactive-opacity:1]
     [--swiper-pagination-bullet-size:12px]
     [--swiper-pagination-bullet-horizontal-gap:5px] 
-        [--swiper-pagination-bottom:-60px]"
+        [--swiper-pagination-bottom:0px]"
         >
           <SwiperSlide>
             <div className='order-[0] flex flex-none grow flex-col items-start gap-15 rounded-lg bg-white px-10 py-15 shadow-[15px_10px_50px_rgba(0,_0,_0,_0.1)]'>

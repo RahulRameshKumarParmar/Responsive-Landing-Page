@@ -1,6 +1,6 @@
 export default function HeroSection() {
     return (
-        <section className='relative before:absolute before:inset-0 before:content-[""] before:bg-[url("../Hero-section.svg")] before:bg-no-repeat before:bg-size-[141%_auto]  before:bg-center py-[140px] before:z-0'>
+        <section className='relative before:absolute before:inset-0 before:content-[""] before:bg-[url("../Hero-section.svg")] before:bg-no-repeat before:bg-size-[141%_auto]  before:bg-center before:z-0 py-[140px] '>
             <div className='relative flex items-center max-w-[1480px] mx-auto z-10 '>
                 <div>
                     <h1 className='not-italic font-bold text-[64px] leading-[77px] tracking-[-0.02em] text-[#FFFFFF] order-none self-stretch flex-grow-0'>Get More Done with whitepace</h1>
